@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FixItNow.Api", "backend\FixItNow.Api.csproj", "{D2D1CD27-D077-4288-A3C7-19A74F7062CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FixItNow.Tests", "tests\FixItNow.Tests.csproj", "{51182DE9-1EFB-46FA-87C4-7D5C4A4750BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2D1CD27-D077-4288-A3C7-19A74F7062CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2D1CD27-D077-4288-A3C7-19A74F7062CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2D1CD27-D077-4288-A3C7-19A74F7062CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2D1CD27-D077-4288-A3C7-19A74F7062CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51182DE9-1EFB-46FA-87C4-7D5C4A4750BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51182DE9-1EFB-46FA-87C4-7D5C4A4750BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51182DE9-1EFB-46FA-87C4-7D5C4A4750BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51182DE9-1EFB-46FA-87C4-7D5C4A4750BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
